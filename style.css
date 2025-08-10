@@ -1,0 +1,22 @@
+html {
+  font-family: sans-serif;
+  background: black;
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  font-size: 3rem;
+  text-shadow: 2px 2px 5px black;
+}
+
+canvas {
+  display: block;
+  background-color: black;
+  border: 1px solid white;
+  margin: 0 auto;
+}
